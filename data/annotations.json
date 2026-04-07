@@ -1,0 +1,1182 @@
+{
+  "translate_en_zh": {
+    "capabilities": [
+      "TextTranslation"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "translate_multi": {
+    "capabilities": [
+      "TextTranslation"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest",
+      "BatchProcessing"
+    ]
+  },
+  "summarizer": {
+    "capabilities": [
+      "TextSummarization"
+    ],
+    "input_modalities": [
+      "TextInput",
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "sentiment": {
+    "capabilities": [
+      "SentimentAnalysis"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest",
+      "BatchProcessing"
+    ]
+  },
+  "ner_agent": {
+    "capabilities": [
+      "NamedEntityRecognition"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "qa_agent": {
+    "capabilities": [
+      "QuestionAnswering"
+    ],
+    "input_modalities": [
+      "TextInput",
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "MultiTurnDialogue"
+    ]
+  },
+  "text_gen": {
+    "capabilities": [
+      "TextGeneration",
+      "ContentWriting"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput",
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest",
+      "StreamingResponse"
+    ]
+  },
+  "classifier": {
+    "capabilities": [
+      "TextClassification"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest",
+      "BatchProcessing"
+    ]
+  },
+  "grammar_agent": {
+    "capabilities": [
+      "GrammarCorrection"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "lang_detect": {
+    "capabilities": [
+      "LanguageDetection"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "img_classifier": {
+    "capabilities": [
+      "ImageClassification"
+    ],
+    "input_modalities": [
+      "ImageInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "obj_detector": {
+    "capabilities": [
+      "ObjectDetection"
+    ],
+    "input_modalities": [
+      "ImageInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput",
+      "ImageOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "ocr_agent": {
+    "capabilities": [
+      "OCR"
+    ],
+    "input_modalities": [
+      "ImageInput",
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest",
+      "BatchProcessing"
+    ]
+  },
+  "img_gen": {
+    "capabilities": [
+      "ImageGeneration"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "ImageOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "img_editor": {
+    "capabilities": [
+      "ImageEditing"
+    ],
+    "input_modalities": [
+      "ImageInput",
+      "TextInput"
+    ],
+    "output_modalities": [
+      "ImageOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "video_analyzer": {
+    "capabilities": [
+      "VideoAnalysis"
+    ],
+    "input_modalities": [
+      "VideoInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput",
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "data_analyst": {
+    "capabilities": [
+      "DataAnalysis"
+    ],
+    "input_modalities": [
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput",
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "db_query": {
+    "capabilities": [
+      "DatabaseQuery"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "chart_maker": {
+    "capabilities": [
+      "DataVisualization"
+    ],
+    "input_modalities": [
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "ImageOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "data_cleaner": {
+    "capabilities": [
+      "DataCleaning"
+    ],
+    "input_modalities": [
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "BatchProcessing"
+    ]
+  },
+  "excel_agent": {
+    "capabilities": [
+      "SpreadsheetProcessing"
+    ],
+    "input_modalities": [
+      "DocumentInput",
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "DocumentOutput",
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "email_drafter": {
+    "capabilities": [
+      "EmailDrafting"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "scheduler": {
+    "capabilities": [
+      "MeetingScheduling"
+    ],
+    "input_modalities": [
+      "TextInput",
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "MultiTurnDialogue",
+      "AsynchronousTask"
+    ]
+  },
+  "support_bot": {
+    "capabilities": [
+      "CustomerSupport"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "MultiTurnDialogue",
+      "StreamingResponse"
+    ]
+  },
+  "doc_gen": {
+    "capabilities": [
+      "DocumentGeneration"
+    ],
+    "input_modalities": [
+      "TextInput",
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "code_gen": {
+    "capabilities": [
+      "CodeGeneration"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "CodeOutput",
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest",
+      "StreamingResponse"
+    ]
+  },
+  "code_reviewer": {
+    "capabilities": [
+      "CodeReview"
+    ],
+    "input_modalities": [
+      "CodeInput"
+    ],
+    "output_modalities": [
+      "TextOutput",
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "math_solver": {
+    "capabilities": [
+      "MathSolving"
+    ],
+    "input_modalities": [
+      "TextInput",
+      "ImageInput"
+    ],
+    "output_modalities": [
+      "TextOutput",
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "legal_agent": {
+    "capabilities": [
+      "LegalAnalysis"
+    ],
+    "input_modalities": [
+      "DocumentInput",
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput",
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "finance_agent": {
+    "capabilities": [
+      "FinancialAnalysis"
+    ],
+    "input_modalities": [
+      "StructuredDataInput",
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput",
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "medical_agent": {
+    "capabilities": [
+      "MedicalDiagnosis"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput",
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "MultiTurnDialogue"
+    ]
+  },
+  "writer": {
+    "capabilities": [
+      "ContentWriting"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "StreamingResponse",
+      "MultiTurnDialogue"
+    ]
+  },
+  "designer": {
+    "capabilities": [
+      "DesignGeneration"
+    ],
+    "input_modalities": [
+      "TextInput",
+      "ImageInput"
+    ],
+    "output_modalities": [
+      "ImageOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "music_gen": {
+    "capabilities": [
+      "MusicGeneration"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "AudioOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "tts_agent": {
+    "capabilities": [
+      "AudioGeneration"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "AudioOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "translate_ja": {
+    "capabilities": [
+      "TextTranslation"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "translate_fr": {
+    "capabilities": [
+      "TextTranslation"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "translate_doc": {
+    "capabilities": [
+      "TextTranslation"
+    ],
+    "input_modalities": [
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "summarizer_stream": {
+    "capabilities": [
+      "TextSummarization"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "StreamingResponse"
+    ]
+  },
+  "ocr_pdf": {
+    "capabilities": [
+      "OCR"
+    ],
+    "input_modalities": [
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "BatchProcessing"
+    ]
+  },
+  "img_classifier_v2": {
+    "capabilities": [
+      "ImageClassification"
+    ],
+    "input_modalities": [
+      "ImageInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest",
+      "BatchProcessing"
+    ]
+  },
+  "qa_stream": {
+    "capabilities": [
+      "QuestionAnswering"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "StreamingResponse"
+    ]
+  },
+  "code_gen_python": {
+    "capabilities": [
+      "CodeGeneration"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "CodeOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "code_gen_js": {
+    "capabilities": [
+      "CodeGeneration"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "CodeOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "data_analyst_v2": {
+    "capabilities": [
+      "DataAnalysis",
+      "DataVisualization"
+    ],
+    "input_modalities": [
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput",
+      "ImageOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "email_formal": {
+    "capabilities": [
+      "EmailDrafting"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "support_multilingual": {
+    "capabilities": [
+      "CustomerSupport",
+      "TextTranslation"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "MultiTurnDialogue"
+    ]
+  },
+  "face_detect": {
+    "capabilities": [
+      "ObjectDetection"
+    ],
+    "input_modalities": [
+      "ImageInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "report_gen": {
+    "capabilities": [
+      "DocumentGeneration",
+      "DataVisualization"
+    ],
+    "input_modalities": [
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "audio_transcribe": {
+    "capabilities": [
+      "NLPTask"
+    ],
+    "input_modalities": [
+      "AudioInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "video_caption": {
+    "capabilities": [
+      "VideoAnalysis",
+      "TextGeneration"
+    ],
+    "input_modalities": [
+      "VideoInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "spreadsheet_analyzer": {
+    "capabilities": [
+      "SpreadsheetProcessing",
+      "DataAnalysis"
+    ],
+    "input_modalities": [
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput",
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "legal_doc_gen": {
+    "capabilities": [
+      "LegalAnalysis",
+      "DocumentGeneration"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "finance_chart": {
+    "capabilities": [
+      "FinancialAnalysis",
+      "DataVisualization"
+    ],
+    "input_modalities": [
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "ImageOutput",
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "content_seo": {
+    "capabilities": [
+      "ContentWriting",
+      "TextGeneration"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "translate_ko": {
+    "capabilities": [
+      "TextTranslation"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "translate_de": {
+    "capabilities": [
+      "TextTranslation"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "translate_batch": {
+    "capabilities": [
+      "TextTranslation"
+    ],
+    "input_modalities": [
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "BatchProcessing"
+    ]
+  },
+  "sentiment_stream": {
+    "capabilities": [
+      "SentimentAnalysis"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "StreamingResponse"
+    ]
+  },
+  "ner_batch": {
+    "capabilities": [
+      "NamedEntityRecognition"
+    ],
+    "input_modalities": [
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "BatchProcessing"
+    ]
+  },
+  "qa_multimodal": {
+    "capabilities": [
+      "QuestionAnswering"
+    ],
+    "input_modalities": [
+      "TextInput",
+      "ImageInput",
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "MultiTurnDialogue"
+    ]
+  },
+  "text_gen_creative": {
+    "capabilities": [
+      "TextGeneration",
+      "ContentWriting"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "StreamingResponse"
+    ]
+  },
+  "text_classifier_multi": {
+    "capabilities": [
+      "TextClassification"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "BatchProcessing"
+    ]
+  },
+  "lang_detect_v2": {
+    "capabilities": [
+      "LanguageDetection"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "grammar_multilingual": {
+    "capabilities": [
+      "GrammarCorrection"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "img_edit_v2": {
+    "capabilities": [
+      "ImageEditing"
+    ],
+    "input_modalities": [
+      "ImageInput",
+      "TextInput"
+    ],
+    "output_modalities": [
+      "ImageOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "video_summarizer": {
+    "capabilities": [
+      "VideoAnalysis",
+      "TextSummarization"
+    ],
+    "input_modalities": [
+      "VideoInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "db_query_nl": {
+    "capabilities": [
+      "DatabaseQuery"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "data_viz_interactive": {
+    "capabilities": [
+      "DataVisualization"
+    ],
+    "input_modalities": [
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "data_cleaner_v2": {
+    "capabilities": [
+      "DataCleaning"
+    ],
+    "input_modalities": [
+      "StructuredDataInput",
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "BatchProcessing"
+    ]
+  },
+  "meeting_notes": {
+    "capabilities": [
+      "NLPTask",
+      "TextSummarization"
+    ],
+    "input_modalities": [
+      "AudioInput"
+    ],
+    "output_modalities": [
+      "TextOutput",
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "customer_support_v2": {
+    "capabilities": [
+      "CustomerSupport"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "MultiTurnDialogue",
+      "StreamingResponse"
+    ]
+  },
+  "doc_gen_pdf": {
+    "capabilities": [
+      "DocumentGeneration"
+    ],
+    "input_modalities": [
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "DocumentOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "code_review_security": {
+    "capabilities": [
+      "CodeReview"
+    ],
+    "input_modalities": [
+      "CodeInput"
+    ],
+    "output_modalities": [
+      "TextOutput",
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "math_solver_v2": {
+    "capabilities": [
+      "MathSolving"
+    ],
+    "input_modalities": [
+      "TextInput",
+      "ImageInput"
+    ],
+    "output_modalities": [
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "medical_triage": {
+    "capabilities": [
+      "MedicalDiagnosis"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "StructuredDataOutput",
+      "TextOutput"
+    ],
+    "collaboration_patterns": [
+      "MultiTurnDialogue"
+    ]
+  },
+  "financial_report": {
+    "capabilities": [
+      "FinancialAnalysis"
+    ],
+    "input_modalities": [
+      "DocumentInput",
+      "StructuredDataInput"
+    ],
+    "output_modalities": [
+      "TextOutput",
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "SynchronousRequest"
+    ]
+  },
+  "legal_contract_review": {
+    "capabilities": [
+      "LegalAnalysis"
+    ],
+    "input_modalities": [
+      "DocumentInput"
+    ],
+    "output_modalities": [
+      "TextOutput",
+      "StructuredDataOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "design_mockup": {
+    "capabilities": [
+      "DesignGeneration"
+    ],
+    "input_modalities": [
+      "TextInput"
+    ],
+    "output_modalities": [
+      "ImageOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  },
+  "music_remix": {
+    "capabilities": [
+      "MusicGeneration"
+    ],
+    "input_modalities": [
+      "AudioInput",
+      "TextInput"
+    ],
+    "output_modalities": [
+      "AudioOutput"
+    ],
+    "collaboration_patterns": [
+      "AsynchronousTask"
+    ]
+  }
+}

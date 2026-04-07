@@ -1,0 +1,24 @@
+{
+  "completeness": {
+    "pass": 80,
+    "fail": 0
+  },
+  "violations": {
+    "total": 115,
+    "by_severity": {
+      "Violation": 27,
+      "Warning": 79,
+      "Info": 9
+    },
+    "by_shape": {
+      "TranslationAgentShape": 18,
+      "BatchAgentShape": 11,
+      "DocumentInputShape": 15,
+      "StructuredOutputShape": 32,
+      "MultiTurnShape": 9,
+      "StreamingAgentShape": 9,
+      "AsyncAgentShape": 18,
+      "CodeGenShape": 3
+    }
+  }
+}

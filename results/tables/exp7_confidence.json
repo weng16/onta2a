@@ -1,0 +1,520 @@
+{
+  "total": 30,
+  "avg_conf": 0.9888888888888888,
+  "high_conf_accuracy": 0.7,
+  "high_conf_count": 30,
+  "low_conf_accuracy": 0.0,
+  "low_conf_count": 0,
+  "details": [
+    {
+      "agent_id": "excel_agent",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 0.5,
+        "output_modalities": 0.5,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "content_seo",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 0.5,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "code_gen_js",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "translate_ja",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "data_cleaner",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 0.5,
+        "output_modalities": 0.5,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "math_solver",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 0.5,
+        "output_modalities": 0.5,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "legal_contract_review",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 0.5,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "img_gen",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "obj_detector",
+      "overall_confidence": 0.9166666666666666,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.6666666666666666
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 0.5,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "report_gen",
+      "overall_confidence": 0.9166666666666666,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.6666666666666666
+      },
+      "dim_accuracy": {
+        "capabilities": 0.5,
+        "input_modalities": 0.5,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "ocr_agent",
+      "overall_confidence": 0.9166666666666666,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.6666666666666666
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.3333333333333333
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "email_formal",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "data_analyst_v2",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 0.3333333333333333,
+        "output_modalities": 0.5,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "music_gen",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "qa_agent",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "sentiment_stream",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 0.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "video_analyzer",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 0.3333333333333333,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "text_classifier_multi",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 0.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "ner_batch",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 0.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "doc_gen",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 0.5,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "img_edit_v2",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 0.5,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "financial_report",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 0.5,
+        "output_modalities": 0.5,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "chart_maker",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 0.5,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "finance_chart",
+      "overall_confidence": 0.9166666666666666,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.6666666666666666
+      },
+      "dim_accuracy": {
+        "capabilities": 0.5,
+        "input_modalities": 0.0,
+        "output_modalities": 0.5,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "img_classifier_v2",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 0.0,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "ocr_pdf",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "support_bot",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 0.5
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "translate_fr",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "data_cleaner_v2",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 0.0,
+        "output_modalities": 0.0,
+        "collaboration_patterns": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "agent_id": "data_viz_interactive",
+      "overall_confidence": 1.0,
+      "dim_confidence": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 1.0,
+        "collaboration_patterns": 1.0
+      },
+      "dim_accuracy": {
+        "capabilities": 1.0,
+        "input_modalities": 1.0,
+        "output_modalities": 0.0,
+        "collaboration_patterns": 0.0
+      },
+      "needs_review": false
+    }
+  ]
+}

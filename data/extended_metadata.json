@@ -1,0 +1,79 @@
+{
+  "real_currency_converter": {
+    "supported_formats": [
+      "json"
+    ],
+    "estimated_latency_ms": 500
+  },
+  "real_weather_agent": {
+    "estimated_latency_ms": 1000
+  },
+  "real_expense_tracker": {
+    "supported_formats": [
+      "jpg",
+      "png",
+      "pdf"
+    ],
+    "estimated_duration_seconds": 30
+  },
+  "real_travel_planner": {
+    "estimated_duration_seconds": 60
+  },
+  "real_code_assistant": {
+    "supported_programming_languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "rust"
+    ]
+  },
+  "real_pdf_analyzer": {
+    "supported_formats": [
+      "pdf"
+    ],
+    "max_batch_size": 50,
+    "estimated_duration_seconds": 15
+  },
+  "real_image_gen": {
+    "estimated_duration_seconds": 20,
+    "supported_formats": [
+      "png",
+      "jpg",
+      "webp"
+    ]
+  },
+  "real_meeting_notes": {
+    "supported_formats": [
+      "mp3",
+      "wav",
+      "m4a"
+    ],
+    "estimated_duration_seconds": 120,
+    "supported_languages": [
+      "en",
+      "zh",
+      "ja",
+      "ko",
+      "es"
+    ]
+  },
+  "real_data_viz": {
+    "supported_formats": [
+      "csv",
+      "json",
+      "xlsx"
+    ],
+    "max_batch_size": 10
+  },
+  "real_email_assistant": {
+    "supported_languages": [
+      "en",
+      "zh",
+      "ja",
+      "fr",
+      "de",
+      "es"
+    ]
+  }
+}

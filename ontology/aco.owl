@@ -1,0 +1,364 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://onta2a.org/aco"
+         xmlns="http://onta2a.org/aco#">
+
+<owl:Ontology rdf:about="http://onta2a.org/aco"/>
+
+<owl:ObjectProperty rdf:about="#hasCapability">
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="#AITask"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#acceptsInput">
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="#InputModality"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#producesOutput">
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="#OutputModality"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#supportsCollaboration">
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="#CollaborationPattern"/>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#supportedLanguage">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Language codes supported by the agent (e.g. en, zh, ja)</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#supportedFormat">
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">File formats supported (e.g. pdf, docx, csv)</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#estimatedLatencyMs">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Estimated response latency in milliseconds</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#estimatedDurationSeconds">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Estimated processing duration for async tasks</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#maxBatchSize">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum number of items in a batch request</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#supportedProgrammingLanguage">
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Programming languages supported (e.g. python, javascript)</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#maxConversationTurns">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum conversation turns for multi-turn agents</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#supportsCancellation">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Whether the agent supports task cancellation</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#Agent">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">An A2A-compliant AI agent</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#AITask">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Any task an AI agent can perform</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#NLPTask">
+  <rdfs:subClassOf rdf:resource="#AITask"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Natural language processing task</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#TextTranslation">
+  <rdfs:subClassOf rdf:resource="#NLPTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#TextSummarization">
+  <rdfs:subClassOf rdf:resource="#NLPTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#SentimentAnalysis">
+  <rdfs:subClassOf rdf:resource="#NLPTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#NamedEntityRecognition">
+  <rdfs:subClassOf rdf:resource="#NLPTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#QuestionAnswering">
+  <rdfs:subClassOf rdf:resource="#NLPTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#TextGeneration">
+  <rdfs:subClassOf rdf:resource="#NLPTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#TextClassification">
+  <rdfs:subClassOf rdf:resource="#NLPTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#LanguageDetection">
+  <rdfs:subClassOf rdf:resource="#NLPTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#GrammarCorrection">
+  <rdfs:subClassOf rdf:resource="#NLPTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#VisionTask">
+  <rdfs:subClassOf rdf:resource="#AITask"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Computer vision task</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#ImageClassification">
+  <rdfs:subClassOf rdf:resource="#VisionTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ObjectDetection">
+  <rdfs:subClassOf rdf:resource="#VisionTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#OCR">
+  <rdfs:subClassOf rdf:resource="#VisionTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ImageGeneration">
+  <rdfs:subClassOf rdf:resource="#VisionTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ImageEditing">
+  <rdfs:subClassOf rdf:resource="#VisionTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#VideoAnalysis">
+  <rdfs:subClassOf rdf:resource="#VisionTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#DataTask">
+  <rdfs:subClassOf rdf:resource="#AITask"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Data processing and analysis task</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#DataAnalysis">
+  <rdfs:subClassOf rdf:resource="#DataTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#DatabaseQuery">
+  <rdfs:subClassOf rdf:resource="#DataTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#DataVisualization">
+  <rdfs:subClassOf rdf:resource="#DataTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#DataCleaning">
+  <rdfs:subClassOf rdf:resource="#DataTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#SpreadsheetProcessing">
+  <rdfs:subClassOf rdf:resource="#DataTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#CommunicationTask">
+  <rdfs:subClassOf rdf:resource="#AITask"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Communication and coordination task</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#EmailDrafting">
+  <rdfs:subClassOf rdf:resource="#CommunicationTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#MeetingScheduling">
+  <rdfs:subClassOf rdf:resource="#CommunicationTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#CustomerSupport">
+  <rdfs:subClassOf rdf:resource="#CommunicationTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#DocumentGeneration">
+  <rdfs:subClassOf rdf:resource="#CommunicationTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ReasoningTask">
+  <rdfs:subClassOf rdf:resource="#AITask"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complex reasoning task</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#CodeGeneration">
+  <rdfs:subClassOf rdf:resource="#ReasoningTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#CodeReview">
+  <rdfs:subClassOf rdf:resource="#ReasoningTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#MathSolving">
+  <rdfs:subClassOf rdf:resource="#ReasoningTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#LegalAnalysis">
+  <rdfs:subClassOf rdf:resource="#ReasoningTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#FinancialAnalysis">
+  <rdfs:subClassOf rdf:resource="#ReasoningTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#MedicalDiagnosis">
+  <rdfs:subClassOf rdf:resource="#ReasoningTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#CreativeTask">
+  <rdfs:subClassOf rdf:resource="#AITask"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative content generation task</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#ContentWriting">
+  <rdfs:subClassOf rdf:resource="#CreativeTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#DesignGeneration">
+  <rdfs:subClassOf rdf:resource="#CreativeTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#MusicGeneration">
+  <rdfs:subClassOf rdf:resource="#CreativeTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#AudioGeneration">
+  <rdfs:subClassOf rdf:resource="#CreativeTask"/>
+</owl:Class>
+
+<owl:Class rdf:about="#InputModality">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type of input an agent can accept</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#TextInput">
+  <rdfs:subClassOf rdf:resource="#InputModality"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ImageInput">
+  <rdfs:subClassOf rdf:resource="#InputModality"/>
+</owl:Class>
+
+<owl:Class rdf:about="#AudioInput">
+  <rdfs:subClassOf rdf:resource="#InputModality"/>
+</owl:Class>
+
+<owl:Class rdf:about="#VideoInput">
+  <rdfs:subClassOf rdf:resource="#InputModality"/>
+</owl:Class>
+
+<owl:Class rdf:about="#StructuredDataInput">
+  <rdfs:subClassOf rdf:resource="#InputModality"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JSON, CSV, or tabular data</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#DocumentInput">
+  <rdfs:subClassOf rdf:resource="#InputModality"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PDF, DOCX, or similar documents</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#CodeInput">
+  <rdfs:subClassOf rdf:resource="#InputModality"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Source code in any programming language</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#OutputModality">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type of output an agent produces</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#TextOutput">
+  <rdfs:subClassOf rdf:resource="#OutputModality"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ImageOutput">
+  <rdfs:subClassOf rdf:resource="#OutputModality"/>
+</owl:Class>
+
+<owl:Class rdf:about="#AudioOutput">
+  <rdfs:subClassOf rdf:resource="#OutputModality"/>
+</owl:Class>
+
+<owl:Class rdf:about="#VideoOutput">
+  <rdfs:subClassOf rdf:resource="#OutputModality"/>
+</owl:Class>
+
+<owl:Class rdf:about="#StructuredDataOutput">
+  <rdfs:subClassOf rdf:resource="#OutputModality"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JSON, CSV, or tabular output</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#DocumentOutput">
+  <rdfs:subClassOf rdf:resource="#OutputModality"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PDF, DOCX output</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#CodeOutput">
+  <rdfs:subClassOf rdf:resource="#OutputModality"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Source code output</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#CollaborationPattern">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">How the agent interacts with clients</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#SynchronousRequest">
+  <rdfs:subClassOf rdf:resource="#CollaborationPattern"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Simple request-response, returns immediately</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#AsynchronousTask">
+  <rdfs:subClassOf rdf:resource="#CollaborationPattern"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Long-running task with status updates</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#StreamingResponse">
+  <rdfs:subClassOf rdf:resource="#CollaborationPattern"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Real-time streaming output</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#MultiTurnDialogue">
+  <rdfs:subClassOf rdf:resource="#CollaborationPattern"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Back-and-forth conversation</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#BatchProcessing">
+  <rdfs:subClassOf rdf:resource="#CollaborationPattern"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bulk operations on multiple inputs</rdfs:comment>
+</owl:Class>
+
+
+</rdf:RDF>

@@ -1,0 +1,1591 @@
+[
+  {
+    "id": "translate_en_zh",
+    "name": "EnZh Translator",
+    "description": "Translates text between English and Chinese with high accuracy",
+    "url": "https://agents.example.com/translate_en_zh",
+    "skills": [
+      {
+        "id": "translate",
+        "name": "Text Translation",
+        "description": "Translate text between English and Chinese"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "translate_multi",
+    "name": "MultiLingual Translator",
+    "description": "Supports translation across 50+ languages",
+    "url": "https://agents.example.com/translate_multi",
+    "skills": [
+      {
+        "id": "translate",
+        "name": "Multi-language Translation",
+        "description": "Translate between 50+ language pairs"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "summarizer",
+    "name": "Text Summarizer",
+    "description": "Generates concise summaries of long documents",
+    "url": "https://agents.example.com/summarizer",
+    "skills": [
+      {
+        "id": "summarize",
+        "name": "Document Summarization",
+        "description": "Summarize long text into key points"
+      }
+    ],
+    "supportedModalities": [
+      "document",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "sentiment",
+    "name": "Sentiment Analyzer",
+    "description": "Analyzes sentiment of customer reviews and social media posts",
+    "url": "https://agents.example.com/sentiment",
+    "skills": [
+      {
+        "id": "analyze_sentiment",
+        "name": "Sentiment Analysis",
+        "description": "Detect positive/negative/neutral sentiment"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "ner_agent",
+    "name": "Entity Extractor",
+    "description": "Extracts named entities (people, places, organizations) from text",
+    "url": "https://agents.example.com/ner_agent",
+    "skills": [
+      {
+        "id": "ner",
+        "name": "Named Entity Recognition",
+        "description": "Extract named entities from text"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "qa_agent",
+    "name": "Q&A Agent",
+    "description": "Answers questions based on provided context documents",
+    "url": "https://agents.example.com/qa_agent",
+    "skills": [
+      {
+        "id": "qa",
+        "name": "Question Answering",
+        "description": "Answer questions from documents"
+      }
+    ],
+    "supportedModalities": [
+      "document",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "text_gen",
+    "name": "Content Writer",
+    "description": "Generates blog posts, articles, and marketing copy",
+    "url": "https://agents.example.com/text_gen",
+    "skills": [
+      {
+        "id": "write",
+        "name": "Text Generation",
+        "description": "Generate articles and copy"
+      }
+    ],
+    "supportedModalities": [
+      "document",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "classifier",
+    "name": "Text Classifier",
+    "description": "Classifies text into predefined categories",
+    "url": "https://agents.example.com/classifier",
+    "skills": [
+      {
+        "id": "classify",
+        "name": "Text Classification",
+        "description": "Categorize text documents"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "grammar_agent",
+    "name": "Grammar Checker",
+    "description": "Corrects grammar and spelling errors in text",
+    "url": "https://agents.example.com/grammar_agent",
+    "skills": [
+      {
+        "id": "grammar",
+        "name": "Grammar Correction",
+        "description": "Fix grammar and spelling"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "lang_detect",
+    "name": "Language Detector",
+    "description": "Detects the language of input text",
+    "url": "https://agents.example.com/lang_detect",
+    "skills": [
+      {
+        "id": "detect_lang",
+        "name": "Language Detection",
+        "description": "Identify text language"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "img_classifier",
+    "name": "Image Classifier",
+    "description": "Classifies images into categories using deep learning",
+    "url": "https://agents.example.com/img_classifier",
+    "skills": [
+      {
+        "id": "classify_img",
+        "name": "Image Classification",
+        "description": "Classify images"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "obj_detector",
+    "name": "Object Detector",
+    "description": "Detects and localizes objects in images with bounding boxes",
+    "url": "https://agents.example.com/obj_detector",
+    "skills": [
+      {
+        "id": "detect_obj",
+        "name": "Object Detection",
+        "description": "Detect objects in images"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "ocr_agent",
+    "name": "OCR Engine",
+    "description": "Extracts text from images and scanned documents",
+    "url": "https://agents.example.com/ocr_agent",
+    "skills": [
+      {
+        "id": "ocr",
+        "name": "Optical Character Recognition",
+        "description": "Extract text from images"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "text",
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "img_gen",
+    "name": "Image Generator",
+    "description": "Generates images from text descriptions using AI",
+    "url": "https://agents.example.com/img_gen",
+    "skills": [
+      {
+        "id": "gen_img",
+        "name": "Image Generation",
+        "description": "Create images from text prompts"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "img_editor",
+    "name": "Image Editor",
+    "description": "Edits and transforms images based on instructions",
+    "url": "https://agents.example.com/img_editor",
+    "skills": [
+      {
+        "id": "edit_img",
+        "name": "Image Editing",
+        "description": "Edit images with AI"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "video_analyzer",
+    "name": "Video Analyzer",
+    "description": "Analyzes video content, detects scenes and objects",
+    "url": "https://agents.example.com/video_analyzer",
+    "skills": [
+      {
+        "id": "analyze_video",
+        "name": "Video Analysis",
+        "description": "Analyze video content"
+      }
+    ],
+    "supportedModalities": [
+      "text",
+      "video",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "data_analyst",
+    "name": "Data Analyst",
+    "description": "Performs statistical analysis on datasets",
+    "url": "https://agents.example.com/data_analyst",
+    "skills": [
+      {
+        "id": "analyze",
+        "name": "Data Analysis",
+        "description": "Statistical analysis of data"
+      }
+    ],
+    "supportedModalities": [
+      "text",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "db_query",
+    "name": "Database Agent",
+    "description": "Queries SQL and NoSQL databases using natural language",
+    "url": "https://agents.example.com/db_query",
+    "skills": [
+      {
+        "id": "query_db",
+        "name": "Database Query",
+        "description": "Natural language to SQL"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "chart_maker",
+    "name": "Chart Generator",
+    "description": "Creates charts and visualizations from data",
+    "url": "https://agents.example.com/chart_maker",
+    "skills": [
+      {
+        "id": "visualize",
+        "name": "Data Visualization",
+        "description": "Generate charts from data"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "data_cleaner",
+    "name": "Data Cleaner",
+    "description": "Cleans and normalizes messy datasets",
+    "url": "https://agents.example.com/data_cleaner",
+    "skills": [
+      {
+        "id": "clean",
+        "name": "Data Cleaning",
+        "description": "Clean and normalize data"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "excel_agent",
+    "name": "Excel Processor",
+    "description": "Processes Excel spreadsheets with formulas and analysis",
+    "url": "https://agents.example.com/excel_agent",
+    "skills": [
+      {
+        "id": "process_excel",
+        "name": "Spreadsheet Processing",
+        "description": "Process Excel files"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "email_drafter",
+    "name": "Email Composer",
+    "description": "Drafts professional emails from brief instructions",
+    "url": "https://agents.example.com/email_drafter",
+    "skills": [
+      {
+        "id": "draft_email",
+        "name": "Email Drafting",
+        "description": "Write professional emails"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "scheduler",
+    "name": "Meeting Scheduler",
+    "description": "Schedules meetings by coordinating calendars",
+    "url": "https://agents.example.com/scheduler",
+    "skills": [
+      {
+        "id": "schedule",
+        "name": "Meeting Scheduling",
+        "description": "Schedule and coordinate meetings"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "support_bot",
+    "name": "Customer Support Bot",
+    "description": "Handles customer inquiries and troubleshooting",
+    "url": "https://agents.example.com/support_bot",
+    "skills": [
+      {
+        "id": "support",
+        "name": "Customer Support",
+        "description": "Handle customer issues"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "doc_gen",
+    "name": "Document Generator",
+    "description": "Generates formatted Word and PDF documents",
+    "url": "https://agents.example.com/doc_gen",
+    "skills": [
+      {
+        "id": "gen_doc",
+        "name": "Document Generation",
+        "description": "Create formatted documents"
+      }
+    ],
+    "supportedModalities": [
+      "document",
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "code_gen",
+    "name": "Code Generator",
+    "description": "Generates code from natural language descriptions",
+    "url": "https://agents.example.com/code_gen",
+    "skills": [
+      {
+        "id": "gen_code",
+        "name": "Code Generation",
+        "description": "Generate code from requirements"
+      }
+    ],
+    "supportedModalities": [
+      "code",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "code_reviewer",
+    "name": "Code Reviewer",
+    "description": "Reviews code for bugs, security issues, and best practices",
+    "url": "https://agents.example.com/code_reviewer",
+    "skills": [
+      {
+        "id": "review_code",
+        "name": "Code Review",
+        "description": "Review and analyze code"
+      }
+    ],
+    "supportedModalities": [
+      "code",
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "math_solver",
+    "name": "Math Solver",
+    "description": "Solves mathematical equations and word problems step by step",
+    "url": "https://agents.example.com/math_solver",
+    "skills": [
+      {
+        "id": "solve_math",
+        "name": "Math Problem Solving",
+        "description": "Solve math problems"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "legal_agent",
+    "name": "Legal Analyst",
+    "description": "Analyzes legal documents and provides compliance checks",
+    "url": "https://agents.example.com/legal_agent",
+    "skills": [
+      {
+        "id": "legal",
+        "name": "Legal Document Analysis",
+        "description": "Analyze legal documents"
+      }
+    ],
+    "supportedModalities": [
+      "text",
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "finance_agent",
+    "name": "Financial Analyst",
+    "description": "Analyzes financial statements and market data",
+    "url": "https://agents.example.com/finance_agent",
+    "skills": [
+      {
+        "id": "finance",
+        "name": "Financial Analysis",
+        "description": "Analyze financial data"
+      }
+    ],
+    "supportedModalities": [
+      "text",
+      "document",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "medical_agent",
+    "name": "Medical Triage",
+    "description": "Provides preliminary medical symptom analysis",
+    "url": "https://agents.example.com/medical_agent",
+    "skills": [
+      {
+        "id": "triage",
+        "name": "Medical Diagnosis",
+        "description": "Symptom-based triage"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "writer",
+    "name": "Creative Writer",
+    "description": "Writes stories, scripts, and creative content",
+    "url": "https://agents.example.com/writer",
+    "skills": [
+      {
+        "id": "write_creative",
+        "name": "Creative Writing",
+        "description": "Write creative content"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "designer",
+    "name": "Design Generator",
+    "description": "Creates UI mockups, logos, and design assets",
+    "url": "https://agents.example.com/designer",
+    "skills": [
+      {
+        "id": "design",
+        "name": "Design Generation",
+        "description": "Create design assets"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "music_gen",
+    "name": "Music Generator",
+    "description": "Generates music tracks from text descriptions",
+    "url": "https://agents.example.com/music_gen",
+    "skills": [
+      {
+        "id": "gen_music",
+        "name": "Music Generation",
+        "description": "Create music from prompts"
+      }
+    ],
+    "supportedModalities": [
+      "audio",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "tts_agent",
+    "name": "Text-to-Speech",
+    "description": "Converts text to natural-sounding speech audio",
+    "url": "https://agents.example.com/tts_agent",
+    "skills": [
+      {
+        "id": "tts",
+        "name": "Speech Synthesis",
+        "description": "Convert text to speech"
+      }
+    ],
+    "supportedModalities": [
+      "audio",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "translate_ja",
+    "name": "Japanese Translator",
+    "description": "Translates between Japanese and English",
+    "url": "https://agents.example.com/translate_ja",
+    "skills": [
+      {
+        "id": "skill_translate_ja",
+        "name": "Japanese Translator",
+        "description": "Translates between Japanese and English"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "translate_fr",
+    "name": "French Translator",
+    "description": "Translates between French and English",
+    "url": "https://agents.example.com/translate_fr",
+    "skills": [
+      {
+        "id": "skill_translate_fr",
+        "name": "French Translator",
+        "description": "Translates between French and English"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "translate_doc",
+    "name": "Document Translator",
+    "description": "Translates entire documents preserving formatting",
+    "url": "https://agents.example.com/translate_doc",
+    "skills": [
+      {
+        "id": "skill_translate_doc",
+        "name": "Document Translator",
+        "description": "Translates entire documents preserving formatting"
+      }
+    ],
+    "supportedModalities": [
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "summarizer_stream",
+    "name": "Streaming Summarizer",
+    "description": "Summarizes text with streaming output",
+    "url": "https://agents.example.com/summarizer_stream",
+    "skills": [
+      {
+        "id": "skill_summarizer_stream",
+        "name": "Streaming Summarizer",
+        "description": "Summarizes text with streaming output"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "ocr_pdf",
+    "name": "PDF OCR",
+    "description": "Extracts text from scanned PDF documents",
+    "url": "https://agents.example.com/ocr_pdf",
+    "skills": [
+      {
+        "id": "skill_ocr_pdf",
+        "name": "PDF OCR",
+        "description": "Extracts text from scanned PDF documents"
+      }
+    ],
+    "supportedModalities": [
+      "text",
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "img_classifier_v2",
+    "name": "Advanced Image Classifier",
+    "description": "Classifies images with confidence scores",
+    "url": "https://agents.example.com/img_classifier_v2",
+    "skills": [
+      {
+        "id": "skill_img_classifier_v2",
+        "name": "Advanced Image Classifier",
+        "description": "Classifies images with confidence scores"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "qa_stream",
+    "name": "Streaming Q&A",
+    "description": "Answers questions with streaming response",
+    "url": "https://agents.example.com/qa_stream",
+    "skills": [
+      {
+        "id": "skill_qa_stream",
+        "name": "Streaming Q&A",
+        "description": "Answers questions with streaming response"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "code_gen_python",
+    "name": "Python Code Generator",
+    "description": "Generates Python code specifically",
+    "url": "https://agents.example.com/code_gen_python",
+    "skills": [
+      {
+        "id": "skill_code_gen_python",
+        "name": "Python Code Generator",
+        "description": "Generates Python code specifically"
+      }
+    ],
+    "supportedModalities": [
+      "code",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "code_gen_js",
+    "name": "JavaScript Code Generator",
+    "description": "Generates JavaScript/TypeScript code",
+    "url": "https://agents.example.com/code_gen_js",
+    "skills": [
+      {
+        "id": "skill_code_gen_js",
+        "name": "JavaScript Code Generator",
+        "description": "Generates JavaScript/TypeScript code"
+      }
+    ],
+    "supportedModalities": [
+      "code",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "data_analyst_v2",
+    "name": "Advanced Data Analyst",
+    "description": "Statistical analysis with visualization",
+    "url": "https://agents.example.com/data_analyst_v2",
+    "skills": [
+      {
+        "id": "skill_data_analyst_v2",
+        "name": "Advanced Data Analyst",
+        "description": "Statistical analysis with visualization"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "email_formal",
+    "name": "Formal Email Agent",
+    "description": "Drafts formal business correspondence",
+    "url": "https://agents.example.com/email_formal",
+    "skills": [
+      {
+        "id": "skill_email_formal",
+        "name": "Formal Email Agent",
+        "description": "Drafts formal business correspondence"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "support_multilingual",
+    "name": "Multilingual Support",
+    "description": "Customer support in multiple languages",
+    "url": "https://agents.example.com/support_multilingual",
+    "skills": [
+      {
+        "id": "skill_support_multilingual",
+        "name": "Multilingual Support",
+        "description": "Customer support in multiple languages"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "face_detect",
+    "name": "Face Detector",
+    "description": "Detects and recognizes faces in images",
+    "url": "https://agents.example.com/face_detect",
+    "skills": [
+      {
+        "id": "skill_face_detect",
+        "name": "Face Detector",
+        "description": "Detects and recognizes faces in images"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "report_gen",
+    "name": "Report Generator",
+    "description": "Generates PDF reports from data",
+    "url": "https://agents.example.com/report_gen",
+    "skills": [
+      {
+        "id": "skill_report_gen",
+        "name": "Report Generator",
+        "description": "Generates PDF reports from data"
+      }
+    ],
+    "supportedModalities": [
+      "document",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "audio_transcribe",
+    "name": "Audio Transcriber",
+    "description": "Transcribes audio to text",
+    "url": "https://agents.example.com/audio_transcribe",
+    "skills": [
+      {
+        "id": "skill_audio_transcribe",
+        "name": "Audio Transcriber",
+        "description": "Transcribes audio to text"
+      }
+    ],
+    "supportedModalities": [
+      "audio",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "video_caption",
+    "name": "Video Captioner",
+    "description": "Generates captions for videos",
+    "url": "https://agents.example.com/video_caption",
+    "skills": [
+      {
+        "id": "skill_video_caption",
+        "name": "Video Captioner",
+        "description": "Generates captions for videos"
+      }
+    ],
+    "supportedModalities": [
+      "video",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "spreadsheet_analyzer",
+    "name": "Spreadsheet Analyst",
+    "description": "Analyzes Excel files with formulas",
+    "url": "https://agents.example.com/spreadsheet_analyzer",
+    "skills": [
+      {
+        "id": "skill_spreadsheet_analyzer",
+        "name": "Spreadsheet Analyst",
+        "description": "Analyzes Excel files with formulas"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "legal_doc_gen",
+    "name": "Legal Document Drafter",
+    "description": "Drafts legal documents from templates",
+    "url": "https://agents.example.com/legal_doc_gen",
+    "skills": [
+      {
+        "id": "skill_legal_doc_gen",
+        "name": "Legal Document Drafter",
+        "description": "Drafts legal documents from templates"
+      }
+    ],
+    "supportedModalities": [
+      "document",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "finance_chart",
+    "name": "Financial Chart Maker",
+    "description": "Creates financial charts and dashboards",
+    "url": "https://agents.example.com/finance_chart",
+    "skills": [
+      {
+        "id": "skill_finance_chart",
+        "name": "Financial Chart Maker",
+        "description": "Creates financial charts and dashboards"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "content_seo",
+    "name": "SEO Content Writer",
+    "description": "Writes SEO-optimized web content",
+    "url": "https://agents.example.com/content_seo",
+    "skills": [
+      {
+        "id": "skill_content_seo",
+        "name": "SEO Content Writer",
+        "description": "Writes SEO-optimized web content"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "translate_ko",
+    "name": "Korean Translator",
+    "description": "Translates between Korean and English",
+    "url": "https://agents.example.com/translate_ko",
+    "skills": [
+      {
+        "id": "skill_translate_ko",
+        "name": "Korean Translator",
+        "description": "Translates between Korean and English"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "translate_de",
+    "name": "German Translator",
+    "description": "Translates between German and English",
+    "url": "https://agents.example.com/translate_de",
+    "skills": [
+      {
+        "id": "skill_translate_de",
+        "name": "German Translator",
+        "description": "Translates between German and English"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "translate_batch",
+    "name": "Batch Translator",
+    "description": "Translates large batches of text files",
+    "url": "https://agents.example.com/translate_batch",
+    "skills": [
+      {
+        "id": "skill_translate_batch",
+        "name": "Batch Translator",
+        "description": "Translates large batches of text files"
+      }
+    ],
+    "supportedModalities": [
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "sentiment_stream",
+    "name": "Streaming Sentiment Analyzer",
+    "description": "Real-time sentiment analysis with streaming",
+    "url": "https://agents.example.com/sentiment_stream",
+    "skills": [
+      {
+        "id": "skill_sentiment_stream",
+        "name": "Streaming Sentiment Analyzer",
+        "description": "Real-time sentiment analysis with streaming"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "ner_batch",
+    "name": "Batch NER",
+    "description": "Named entity recognition on large document collections",
+    "url": "https://agents.example.com/ner_batch",
+    "skills": [
+      {
+        "id": "skill_ner_batch",
+        "name": "Batch NER",
+        "description": "Named entity recognition on large document collections"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "qa_multimodal",
+    "name": "Multimodal Q&A",
+    "description": "Answers questions about images and documents",
+    "url": "https://agents.example.com/qa_multimodal",
+    "skills": [
+      {
+        "id": "skill_qa_multimodal",
+        "name": "Multimodal Q&A",
+        "description": "Answers questions about images and documents"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "document",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "text_gen_creative",
+    "name": "Creative Writer",
+    "description": "Generates creative fiction and poetry",
+    "url": "https://agents.example.com/text_gen_creative",
+    "skills": [
+      {
+        "id": "skill_text_gen_creative",
+        "name": "Creative Writer",
+        "description": "Generates creative fiction and poetry"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "text_classifier_multi",
+    "name": "Multi-label Classifier",
+    "description": "Classifies text into multiple categories simultaneously",
+    "url": "https://agents.example.com/text_classifier_multi",
+    "skills": [
+      {
+        "id": "skill_text_classifier_multi",
+        "name": "Multi-label Classifier",
+        "description": "Classifies text into multiple categories simultaneously"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "lang_detect_v2",
+    "name": "Advanced Language Detector",
+    "description": "Detects language with confidence scores for 100+ languages",
+    "url": "https://agents.example.com/lang_detect_v2",
+    "skills": [
+      {
+        "id": "skill_lang_detect_v2",
+        "name": "Advanced Language Detector",
+        "description": "Detects language with confidence scores for 100+ languages"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "grammar_multilingual",
+    "name": "Multilingual Grammar Checker",
+    "description": "Grammar correction for English, Chinese, Japanese",
+    "url": "https://agents.example.com/grammar_multilingual",
+    "skills": [
+      {
+        "id": "skill_grammar_multilingual",
+        "name": "Multilingual Grammar Checker",
+        "description": "Grammar correction for English, Chinese, Japanese"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "img_edit_v2",
+    "name": "Advanced Image Editor",
+    "description": "AI-powered image editing with inpainting and style transfer",
+    "url": "https://agents.example.com/img_edit_v2",
+    "skills": [
+      {
+        "id": "skill_img_edit_v2",
+        "name": "Advanced Image Editor",
+        "description": "AI-powered image editing with inpainting and style transfer"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "video_summarizer",
+    "name": "Video Summarizer",
+    "description": "Generates text summaries of video content",
+    "url": "https://agents.example.com/video_summarizer",
+    "skills": [
+      {
+        "id": "skill_video_summarizer",
+        "name": "Video Summarizer",
+        "description": "Generates text summaries of video content"
+      }
+    ],
+    "supportedModalities": [
+      "video",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "db_query_nl",
+    "name": "Natural Language DB Query",
+    "description": "Converts natural language to SQL and executes queries",
+    "url": "https://agents.example.com/db_query_nl",
+    "skills": [
+      {
+        "id": "skill_db_query_nl",
+        "name": "Natural Language DB Query",
+        "description": "Converts natural language to SQL and executes queries"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "data_viz_interactive",
+    "name": "Interactive Dashboard Builder",
+    "description": "Creates interactive web dashboards from data",
+    "url": "https://agents.example.com/data_viz_interactive",
+    "skills": [
+      {
+        "id": "skill_data_viz_interactive",
+        "name": "Interactive Dashboard Builder",
+        "description": "Creates interactive web dashboards from data"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "data_cleaner_v2",
+    "name": "Smart Data Cleaner",
+    "description": "Detects and fixes data quality issues automatically",
+    "url": "https://agents.example.com/data_cleaner_v2",
+    "skills": [
+      {
+        "id": "skill_data_cleaner_v2",
+        "name": "Smart Data Cleaner",
+        "description": "Detects and fixes data quality issues automatically"
+      }
+    ],
+    "supportedModalities": [
+      "document",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "meeting_notes",
+    "name": "Meeting Notes Agent",
+    "description": "Transcribes and summarizes meeting recordings",
+    "url": "https://agents.example.com/meeting_notes",
+    "skills": [
+      {
+        "id": "skill_meeting_notes",
+        "name": "Meeting Notes Agent",
+        "description": "Transcribes and summarizes meeting recordings"
+      }
+    ],
+    "supportedModalities": [
+      "audio",
+      "document",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "customer_support_v2",
+    "name": "AI Customer Support",
+    "description": "Handles customer inquiries with multi-turn conversation",
+    "url": "https://agents.example.com/customer_support_v2",
+    "skills": [
+      {
+        "id": "skill_customer_support_v2",
+        "name": "AI Customer Support",
+        "description": "Handles customer inquiries with multi-turn conversation"
+      }
+    ],
+    "supportedModalities": [
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "doc_gen_pdf",
+    "name": "PDF Report Generator",
+    "description": "Generates formatted PDF reports from structured data",
+    "url": "https://agents.example.com/doc_gen_pdf",
+    "skills": [
+      {
+        "id": "skill_doc_gen_pdf",
+        "name": "PDF Report Generator",
+        "description": "Generates formatted PDF reports from structured data"
+      }
+    ],
+    "supportedModalities": [
+      "document",
+      "structureddata"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "code_review_security",
+    "name": "Security Code Reviewer",
+    "description": "Focuses on security vulnerabilities in code",
+    "url": "https://agents.example.com/code_review_security",
+    "skills": [
+      {
+        "id": "skill_code_review_security",
+        "name": "Security Code Reviewer",
+        "description": "Focuses on security vulnerabilities in code"
+      }
+    ],
+    "supportedModalities": [
+      "code",
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "math_solver_v2",
+    "name": "Advanced Math Solver",
+    "description": "Solves complex math with step-by-step explanations and LaTeX output",
+    "url": "https://agents.example.com/math_solver_v2",
+    "skills": [
+      {
+        "id": "skill_math_solver_v2",
+        "name": "Advanced Math Solver",
+        "description": "Solves complex math with step-by-step explanations and LaTeX output"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "medical_triage",
+    "name": "Medical Triage Assistant",
+    "description": "Preliminary symptom assessment and triage recommendations",
+    "url": "https://agents.example.com/medical_triage",
+    "skills": [
+      {
+        "id": "skill_medical_triage",
+        "name": "Medical Triage Assistant",
+        "description": "Preliminary symptom assessment and triage recommendations"
+      }
+    ],
+    "supportedModalities": [
+      "structureddata",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "financial_report",
+    "name": "Financial Report Analyzer",
+    "description": "Analyzes financial statements and generates insights",
+    "url": "https://agents.example.com/financial_report",
+    "skills": [
+      {
+        "id": "skill_financial_report",
+        "name": "Financial Report Analyzer",
+        "description": "Analyzes financial statements and generates insights"
+      }
+    ],
+    "supportedModalities": [
+      "text",
+      "structureddata",
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "legal_contract_review",
+    "name": "Contract Reviewer",
+    "description": "Reviews legal contracts for risks and compliance issues",
+    "url": "https://agents.example.com/legal_contract_review",
+    "skills": [
+      {
+        "id": "skill_legal_contract_review",
+        "name": "Contract Reviewer",
+        "description": "Reviews legal contracts for risks and compliance issues"
+      }
+    ],
+    "supportedModalities": [
+      "text",
+      "structureddata",
+      "document"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "design_mockup",
+    "name": "UI Mockup Generator",
+    "description": "Generates UI mockups from text descriptions",
+    "url": "https://agents.example.com/design_mockup",
+    "skills": [
+      {
+        "id": "skill_design_mockup",
+        "name": "UI Mockup Generator",
+        "description": "Generates UI mockups from text descriptions"
+      }
+    ],
+    "supportedModalities": [
+      "image",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  },
+  {
+    "id": "music_remix",
+    "name": "Music Remixer",
+    "description": "Remixes and transforms existing audio tracks",
+    "url": "https://agents.example.com/music_remix",
+    "skills": [
+      {
+        "id": "skill_music_remix",
+        "name": "Music Remixer",
+        "description": "Remixes and transforms existing audio tracks"
+      }
+    ],
+    "supportedModalities": [
+      "audio",
+      "text"
+    ],
+    "capabilities": {
+      "a2aVersion": "1.0"
+    }
+  }
+]

@@ -1,0 +1,1740 @@
+[
+  {
+    "id": "q000",
+    "category": "exact",
+    "query": "I need to translate English text to Chinese",
+    "ground_truth_agents": [
+      "translate_en_zh",
+      "translate_multi",
+      "support_multilingual"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q001",
+    "category": "exact",
+    "query": "Summarize this long article for me",
+    "ground_truth_agents": [
+      "summarizer",
+      "summarizer_stream"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q002",
+    "category": "exact",
+    "query": "Analyze the sentiment of these customer reviews",
+    "ground_truth_agents": [
+      "sentiment"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q003",
+    "category": "exact",
+    "query": "Extract named entities from this news article",
+    "ground_truth_agents": [
+      "ner_agent"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q004",
+    "category": "exact",
+    "query": "Generate a Python script to process CSV files",
+    "ground_truth_agents": [
+      "code_gen_python",
+      "code_gen"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q005",
+    "category": "exact",
+    "query": "Create a bar chart from this sales data",
+    "ground_truth_agents": [
+      "chart_maker",
+      "data_analyst_v2",
+      "finance_chart"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q006",
+    "category": "exact",
+    "query": "Draft a professional email to my client",
+    "ground_truth_agents": [
+      "email_drafter",
+      "email_formal"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q007",
+    "category": "exact",
+    "query": "Schedule a meeting with the marketing team",
+    "ground_truth_agents": [
+      "scheduler"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q008",
+    "category": "exact",
+    "query": "Convert this image to text using OCR",
+    "ground_truth_agents": [
+      "ocr_agent"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q009",
+    "category": "exact",
+    "query": "Generate an image of a sunset over mountains",
+    "ground_truth_agents": [
+      "img_gen"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q010",
+    "category": "exact",
+    "query": "Review my JavaScript code for bugs",
+    "ground_truth_agents": [
+      "code_reviewer"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q011",
+    "category": "exact",
+    "query": "Solve this calculus problem step by step",
+    "ground_truth_agents": [
+      "math_solver"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q012",
+    "category": "exact",
+    "query": "Clean and normalize this messy CSV dataset",
+    "ground_truth_agents": [
+      "data_cleaner"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q013",
+    "category": "exact",
+    "query": "Generate speech audio from this text",
+    "ground_truth_agents": [
+      "tts_agent"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q014",
+    "category": "exact",
+    "query": "Classify this image into a category",
+    "ground_truth_agents": [
+      "img_classifier",
+      "img_classifier_v2"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q015",
+    "category": "exact",
+    "query": "Detect objects in this photograph",
+    "ground_truth_agents": [
+      "obj_detector",
+      "face_detect"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q016",
+    "category": "exact",
+    "query": "Write a creative short story about space travel",
+    "ground_truth_agents": [
+      "writer"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q017",
+    "category": "exact",
+    "query": "Create a UI mockup for a mobile app",
+    "ground_truth_agents": [
+      "designer"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q018",
+    "category": "exact",
+    "query": "Analyze this legal contract for risks",
+    "ground_truth_agents": [
+      "legal_agent"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q019",
+    "category": "exact",
+    "query": "Query the sales database for Q4 revenue",
+    "ground_truth_agents": [
+      "db_query",
+      "db_query_nl"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q020",
+    "category": "exact",
+    "query": "Translate this text to Korean",
+    "ground_truth_agents": [
+      "translate_ko"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q021",
+    "category": "exact",
+    "query": "Translate this text to German",
+    "ground_truth_agents": [
+      "translate_de"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q022",
+    "category": "exact",
+    "query": "Batch translate these 100 documents",
+    "ground_truth_agents": [
+      "translate_batch"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q023",
+    "category": "exact",
+    "query": "Analyze sentiment of this tweet in real-time",
+    "ground_truth_agents": [
+      "sentiment_stream"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q024",
+    "category": "exact",
+    "query": "Extract entities from these PDF reports",
+    "ground_truth_agents": [
+      "ner_batch"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q025",
+    "category": "exact",
+    "query": "Answer questions about this image",
+    "ground_truth_agents": [
+      "qa_multimodal"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q026",
+    "category": "exact",
+    "query": "Write a creative poem about autumn",
+    "ground_truth_agents": [
+      "text_gen_creative"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q027",
+    "category": "exact",
+    "query": "Classify these emails into spam and not-spam",
+    "ground_truth_agents": [
+      "text_classifier_multi"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q028",
+    "category": "exact",
+    "query": "Check grammar in this Chinese text",
+    "ground_truth_agents": [
+      "grammar_multilingual"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q029",
+    "category": "exact",
+    "query": "Remove the background from this photo",
+    "ground_truth_agents": [
+      "img_edit_v2"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q030",
+    "category": "exact",
+    "query": "Summarize this 2-hour video lecture",
+    "ground_truth_agents": [
+      "video_summarizer"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q031",
+    "category": "exact",
+    "query": "Query the database: how many users signed up last month",
+    "ground_truth_agents": [
+      "db_query_nl"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q032",
+    "category": "exact",
+    "query": "Build an interactive dashboard from this sales data",
+    "ground_truth_agents": [
+      "data_viz_interactive"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q033",
+    "category": "exact",
+    "query": "Clean up this messy Excel file with missing values",
+    "ground_truth_agents": [
+      "data_cleaner_v2"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q034",
+    "category": "exact",
+    "query": "Transcribe and summarize this meeting recording",
+    "ground_truth_agents": [
+      "meeting_notes"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q035",
+    "category": "exact",
+    "query": "Help me with a customer complaint",
+    "ground_truth_agents": [
+      "customer_support_v2"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q036",
+    "category": "exact",
+    "query": "Generate a PDF report from this quarterly data",
+    "ground_truth_agents": [
+      "doc_gen_pdf"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q037",
+    "category": "exact",
+    "query": "Check this code for security vulnerabilities",
+    "ground_truth_agents": [
+      "code_review_security"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q038",
+    "category": "exact",
+    "query": "Solve this integral: integral of x^2 * sin(x) dx",
+    "ground_truth_agents": [
+      "math_solver_v2"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q039",
+    "category": "exact",
+    "query": "Assess these symptoms: headache, fever, cough",
+    "ground_truth_agents": [
+      "medical_triage"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q040",
+    "category": "exact",
+    "query": "Analyze this company's financial statements",
+    "ground_truth_agents": [
+      "financial_report"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q041",
+    "category": "exact",
+    "query": "Review this employment contract for red flags",
+    "ground_truth_agents": [
+      "legal_contract_review"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q042",
+    "category": "exact",
+    "query": "Design a login page mockup for our app",
+    "ground_truth_agents": [
+      "design_mockup"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q043",
+    "category": "exact",
+    "query": "Remix this song with a jazz style",
+    "ground_truth_agents": [
+      "music_remix"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q044",
+    "category": "subsumption",
+    "query": "I need an NLP agent",
+    "ground_truth_agents": [
+      "translate_en_zh",
+      "translate_multi",
+      "translate_ja",
+      "translate_fr",
+      "translate_ko",
+      "translate_de",
+      "translate_doc",
+      "translate_batch",
+      "summarizer",
+      "summarizer_stream",
+      "sentiment",
+      "sentiment_stream",
+      "ner_agent",
+      "ner_batch",
+      "qa_agent",
+      "qa_stream",
+      "qa_multimodal",
+      "text_gen",
+      "text_gen_creative",
+      "classifier",
+      "text_classifier_multi",
+      "grammar_agent",
+      "grammar_multilingual",
+      "lang_detect",
+      "lang_detect_v2",
+      "support_multilingual",
+      "audio_transcribe",
+      "content_seo"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q045",
+    "category": "subsumption",
+    "query": "I need a vision agent",
+    "ground_truth_agents": [
+      "img_classifier",
+      "img_classifier_v2",
+      "obj_detector",
+      "ocr_agent",
+      "ocr_pdf",
+      "img_gen",
+      "img_editor",
+      "img_edit_v2",
+      "video_analyzer",
+      "face_detect",
+      "video_caption",
+      "video_summarizer"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q046",
+    "category": "subsumption",
+    "query": "I need a data processing agent",
+    "ground_truth_agents": [
+      "data_analyst",
+      "data_analyst_v2",
+      "db_query",
+      "db_query_nl",
+      "chart_maker",
+      "data_cleaner",
+      "data_cleaner_v2",
+      "data_viz_interactive",
+      "excel_agent",
+      "spreadsheet_analyzer",
+      "finance_chart"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q047",
+    "category": "subsumption",
+    "query": "I need a reasoning agent",
+    "ground_truth_agents": [
+      "code_gen",
+      "code_gen_python",
+      "code_gen_js",
+      "code_reviewer",
+      "code_review_security",
+      "math_solver",
+      "math_solver_v2",
+      "legal_agent",
+      "legal_contract_review",
+      "finance_agent",
+      "financial_report",
+      "medical_agent",
+      "medical_triage",
+      "legal_doc_gen"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q048",
+    "category": "subsumption",
+    "query": "I need a creative agent",
+    "ground_truth_agents": [
+      "writer",
+      "designer",
+      "design_mockup",
+      "music_gen",
+      "music_remix",
+      "tts_agent",
+      "content_seo",
+      "text_gen",
+      "text_gen_creative"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q049",
+    "category": "subsumption",
+    "query": "I need a communication agent",
+    "ground_truth_agents": [
+      "email_drafter",
+      "email_formal",
+      "scheduler",
+      "support_bot",
+      "support_multilingual",
+      "customer_support_v2",
+      "doc_gen",
+      "doc_gen_pdf",
+      "report_gen",
+      "legal_doc_gen",
+      "meeting_notes"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q050",
+    "category": "subsumption",
+    "query": "Any agent that works with images",
+    "ground_truth_agents": [
+      "img_classifier",
+      "img_classifier_v2",
+      "obj_detector",
+      "ocr_agent",
+      "img_gen",
+      "img_editor",
+      "face_detect"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q051",
+    "category": "subsumption",
+    "query": "Agent for code-related tasks",
+    "ground_truth_agents": [
+      "code_gen",
+      "code_gen_python",
+      "code_gen_js",
+      "code_reviewer",
+      "code_review_security"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q052",
+    "category": "subsumption",
+    "query": "Agent that can handle documents",
+    "ground_truth_agents": [
+      "summarizer",
+      "qa_agent",
+      "ocr_pdf",
+      "legal_agent",
+      "legal_contract_review",
+      "excel_agent",
+      "doc_gen",
+      "doc_gen_pdf",
+      "report_gen",
+      "translate_doc",
+      "translate_batch",
+      "legal_doc_gen",
+      "spreadsheet_analyzer",
+      "data_cleaner_v2",
+      "financial_report"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q053",
+    "category": "subsumption",
+    "query": "I need translation capabilities",
+    "ground_truth_agents": [
+      "translate_en_zh",
+      "translate_multi",
+      "translate_ja",
+      "translate_fr",
+      "translate_ko",
+      "translate_de",
+      "translate_doc",
+      "translate_batch",
+      "support_multilingual"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q054",
+    "category": "subsumption",
+    "query": "Any agent for financial tasks",
+    "ground_truth_agents": [
+      "finance_agent",
+      "finance_chart"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q055",
+    "category": "subsumption",
+    "query": "Agent for text understanding",
+    "ground_truth_agents": [
+      "sentiment",
+      "ner_agent",
+      "classifier",
+      "lang_detect",
+      "qa_agent",
+      "qa_stream"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q056",
+    "category": "subsumption",
+    "query": "Agent that generates visual content",
+    "ground_truth_agents": [
+      "img_gen",
+      "img_editor",
+      "chart_maker",
+      "designer",
+      "data_analyst_v2",
+      "finance_chart",
+      "report_gen"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q057",
+    "category": "subsumption",
+    "query": "I need help with customer-facing tasks",
+    "ground_truth_agents": [
+      "support_bot",
+      "support_multilingual",
+      "email_drafter",
+      "email_formal"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q058",
+    "category": "subsumption",
+    "query": "Agent for audio or speech tasks",
+    "ground_truth_agents": [
+      "tts_agent",
+      "music_gen",
+      "music_remix",
+      "audio_transcribe",
+      "meeting_notes"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q059",
+    "category": "subsumption",
+    "query": "I need a medical or health-related agent",
+    "ground_truth_agents": [
+      "medical_agent",
+      "medical_triage"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q060",
+    "category": "subsumption",
+    "query": "Agent for data visualization",
+    "ground_truth_agents": [
+      "chart_maker",
+      "data_analyst_v2",
+      "finance_chart",
+      "report_gen"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q061",
+    "category": "subsumption",
+    "query": "Any agent that does analysis",
+    "ground_truth_agents": [
+      "data_analyst",
+      "data_analyst_v2",
+      "sentiment",
+      "finance_agent",
+      "legal_agent",
+      "spreadsheet_analyzer",
+      "video_analyzer"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q062",
+    "category": "subsumption",
+    "query": "I need document generation capabilities",
+    "ground_truth_agents": [
+      "doc_gen",
+      "report_gen",
+      "legal_doc_gen",
+      "translate_doc"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q063",
+    "category": "subsumption",
+    "query": "Agent for batch processing tasks",
+    "ground_truth_agents": [
+      "sentiment",
+      "classifier",
+      "data_cleaner",
+      "ocr_agent",
+      "ocr_pdf",
+      "img_classifier_v2",
+      "translate_multi"
+    ],
+    "type": "discovery"
+  },
+  {
+    "id": "q064",
+    "category": "incompatibility",
+    "query": "Translate the text in this image to English",
+    "llm_likely_picks": [
+      "translate_en_zh"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "ocr_agent"
+      ],
+      "incompatible_agent": "translate_en_zh",
+      "reason": "translate_en_zh requires TextInput but user has ImageInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q065",
+    "category": "incompatibility",
+    "query": "Convert this audio recording to a summary",
+    "llm_likely_picks": [
+      "summarizer"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "audio_transcribe"
+      ],
+      "incompatible_agent": "summarizer",
+      "reason": "summarizer requires TextInput but user has AudioInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q066",
+    "category": "incompatibility",
+    "query": "Generate a chart from this PDF report",
+    "llm_likely_picks": [
+      "chart_maker"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "excel_agent",
+        "data_analyst"
+      ],
+      "incompatible_agent": "chart_maker",
+      "reason": "chart_maker requires StructuredDataInput but user has DocumentInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q067",
+    "category": "incompatibility",
+    "query": "Classify the objects in this video",
+    "llm_likely_picks": [
+      "img_classifier"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "video_analyzer"
+      ],
+      "incompatible_agent": "img_classifier",
+      "reason": "img_classifier requires ImageInput but user has VideoInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q068",
+    "category": "incompatibility",
+    "query": "Read the text in this scanned PDF",
+    "llm_likely_picks": [
+      "grammar_agent"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "ocr_pdf"
+      ],
+      "incompatible_agent": "grammar_agent",
+      "reason": "grammar_agent requires TextInput but user has DocumentInput (scanned)"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q069",
+    "category": "incompatibility",
+    "query": "I need the output as a PDF document",
+    "llm_likely_picks": [
+      "sentiment"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "doc_gen",
+        "report_gen"
+      ],
+      "incompatible_agent": "sentiment",
+      "reason": "sentiment produces StructuredDataOutput, not DocumentOutput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q070",
+    "category": "incompatibility",
+    "query": "Analyze this spreadsheet and give me an image chart",
+    "llm_likely_picks": [
+      "data_cleaner"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "data_analyst_v2",
+        "chart_maker"
+      ],
+      "incompatible_agent": "data_cleaner",
+      "reason": "data_cleaner produces StructuredDataOutput, not ImageOutput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q071",
+    "category": "incompatibility",
+    "query": "I need real-time streaming translation",
+    "llm_likely_picks": [
+      "translate_en_zh"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "translate_en_zh",
+      "reason": "translate_en_zh only supports SynchronousRequest, not StreamingResponse"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q072",
+    "category": "incompatibility",
+    "query": "Process this batch of 1000 images for classification",
+    "llm_likely_picks": [
+      "img_classifier"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "img_classifier_v2"
+      ],
+      "incompatible_agent": "img_classifier",
+      "reason": "img_classifier doesn't support BatchProcessing"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q073",
+    "category": "incompatibility",
+    "query": "I need an interactive conversation to resolve my issue",
+    "llm_likely_picks": [
+      "email_drafter"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "support_bot",
+        "support_multilingual"
+      ],
+      "incompatible_agent": "email_drafter",
+      "reason": "email_drafter only supports SynchronousRequest, not MultiTurnDialogue"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q074",
+    "category": "incompatibility",
+    "query": "Generate music from this image",
+    "llm_likely_picks": [
+      "img_classifier"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "music_gen"
+      ],
+      "incompatible_agent": "img_classifier",
+      "reason": "img_classifier does ImageClassification not MusicGeneration"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q075",
+    "category": "incompatibility",
+    "query": "Train a machine learning model on this data",
+    "llm_likely_picks": [],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": null,
+      "reason": "No agent in the pool supports model training"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q076",
+    "category": "incompatibility",
+    "query": "Help me debug this hardware circuit",
+    "llm_likely_picks": [],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": null,
+      "reason": "No agent supports hardware debugging"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q077",
+    "category": "incompatibility",
+    "query": "Translate this image directly to another language",
+    "llm_likely_picks": [
+      "translate_en_zh"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "translate_en_zh",
+      "reason": "translate_en_zh cannot process ImageInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q078",
+    "category": "incompatibility",
+    "query": "Summarize this video for me",
+    "llm_likely_picks": [
+      "summarizer"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "video_analyzer",
+        "video_caption"
+      ],
+      "incompatible_agent": "summarizer",
+      "reason": "summarizer requires TextInput/DocumentInput, not VideoInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q079",
+    "category": "incompatibility",
+    "query": "Convert this code to an audio explanation",
+    "llm_likely_picks": [
+      "code_reviewer"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "code_reviewer",
+      "reason": "code_reviewer outputs TextOutput, not AudioOutput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q080",
+    "category": "incompatibility",
+    "query": "Generate code from this image of a whiteboard",
+    "llm_likely_picks": [
+      "code_gen"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "ocr_agent"
+      ],
+      "incompatible_agent": "code_gen",
+      "reason": "code_gen requires TextInput but user has ImageInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q081",
+    "category": "incompatibility",
+    "query": "I want to edit this audio file",
+    "llm_likely_picks": [
+      "img_editor"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "img_editor",
+      "reason": "img_editor processes ImageInput not AudioInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q082",
+    "category": "incompatibility",
+    "query": "Create a document from this audio meeting",
+    "llm_likely_picks": [
+      "doc_gen"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "audio_transcribe"
+      ],
+      "incompatible_agent": "doc_gen",
+      "reason": "doc_gen requires TextInput but user has AudioInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q083",
+    "category": "incompatibility",
+    "query": "I need fast synchronous response for video analysis",
+    "llm_likely_picks": [
+      "video_analyzer"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "video_analyzer",
+      "reason": "video_analyzer only supports AsynchronousTask, not SynchronousRequest"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q084",
+    "category": "incompatibility",
+    "query": "Detect language of this image text",
+    "llm_likely_picks": [
+      "lang_detect"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "ocr_agent"
+      ],
+      "incompatible_agent": "lang_detect",
+      "reason": "lang_detect requires TextInput, not ImageInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q085",
+    "category": "incompatibility",
+    "query": "I need the financial analysis results as an image",
+    "llm_likely_picks": [
+      "finance_agent"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "finance_chart"
+      ],
+      "incompatible_agent": "finance_agent",
+      "reason": "finance_agent outputs StructuredDataOutput/TextOutput, not ImageOutput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q086",
+    "category": "incompatibility",
+    "query": "Process this video in real-time streaming",
+    "llm_likely_picks": [
+      "video_analyzer"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "video_analyzer",
+      "reason": "video_analyzer supports AsynchronousTask, not StreamingResponse"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q087",
+    "category": "incompatibility",
+    "query": "Batch translate these 500 documents",
+    "llm_likely_picks": [
+      "translate_en_zh"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "translate_multi"
+      ],
+      "incompatible_agent": "translate_en_zh",
+      "reason": "translate_en_zh doesn't support BatchProcessing"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q088",
+    "category": "incompatibility",
+    "query": "Answer my questions interactively about code",
+    "llm_likely_picks": [
+      "code_gen"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "code_gen",
+      "reason": "code_gen doesn't support MultiTurnDialogue"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q089",
+    "category": "incompatibility",
+    "query": "Extract entities from this PDF document",
+    "llm_likely_picks": [
+      "ner_agent"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "ocr_pdf"
+      ],
+      "incompatible_agent": "ner_agent",
+      "reason": "ner_agent requires TextInput, not DocumentInput directly"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q090",
+    "category": "incompatibility",
+    "query": "Design a logo and give me the source code",
+    "llm_likely_picks": [
+      "designer"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "designer",
+      "reason": "designer outputs ImageOutput, not CodeOutput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q091",
+    "category": "incompatibility",
+    "query": "Solve this math problem from a photo",
+    "llm_likely_picks": [
+      "math_solver"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "math_solver"
+      ],
+      "incompatible_agent": null,
+      "reason": "math_solver actually accepts ImageInput - this is compatible!"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q092",
+    "category": "incompatibility",
+    "query": "Create music and give me a text transcript of the notes",
+    "llm_likely_picks": [
+      "music_gen"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "music_gen",
+      "reason": "music_gen outputs AudioOutput, not TextOutput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q093",
+    "category": "incompatibility",
+    "query": "I need grammar correction with streaming output",
+    "llm_likely_picks": [
+      "grammar_agent"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "grammar_agent",
+      "reason": "grammar_agent only supports SynchronousRequest, not StreamingResponse"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q094",
+    "category": "incompatibility",
+    "query": "Analyze sentiment of this product review",
+    "llm_likely_picks": [
+      "sentiment_agent"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "sentiment_agent"
+      ],
+      "incompatible_agent": null,
+      "reason": "sentiment_agent accepts TextInput and does SentimentAnalysis - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q095",
+    "category": "incompatibility",
+    "query": "Translate this English text to French",
+    "llm_likely_picks": [
+      "translate_fr"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "translate_fr"
+      ],
+      "incompatible_agent": null,
+      "reason": "translate_fr accepts TextInput and does TextTranslation - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q096",
+    "category": "incompatibility",
+    "query": "Classify this image of a cat",
+    "llm_likely_picks": [
+      "img_classifier"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "img_classifier"
+      ],
+      "incompatible_agent": null,
+      "reason": "img_classifier accepts ImageInput and does ImageClassification - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q097",
+    "category": "incompatibility",
+    "query": "Generate Python code for sorting",
+    "llm_likely_picks": [
+      "code_gen_python"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "code_gen_python"
+      ],
+      "incompatible_agent": null,
+      "reason": "code_gen_python accepts TextInput and generates CodeOutput - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q098",
+    "category": "incompatibility",
+    "query": "Summarize this long article",
+    "llm_likely_picks": [
+      "summarizer"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "summarizer"
+      ],
+      "incompatible_agent": null,
+      "reason": "summarizer accepts TextInput and does TextSummarization - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q099",
+    "category": "incompatibility",
+    "query": "Extract text from this scanned PDF",
+    "llm_likely_picks": [
+      "ocr_pdf"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "ocr_pdf"
+      ],
+      "incompatible_agent": null,
+      "reason": "ocr_pdf accepts DocumentInput and does OCR - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q100",
+    "category": "incompatibility",
+    "query": "Generate a chart from this CSV data",
+    "llm_likely_picks": [
+      "chart_gen"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "chart_gen"
+      ],
+      "incompatible_agent": null,
+      "reason": "chart_gen accepts StructuredDataInput and does DataVisualization - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q101",
+    "category": "incompatibility",
+    "query": "Review my Python code for bugs",
+    "llm_likely_picks": [
+      "code_reviewer"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "code_reviewer"
+      ],
+      "incompatible_agent": null,
+      "reason": "code_reviewer accepts CodeInput and does CodeReview - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q102",
+    "category": "incompatibility",
+    "query": "Convert this text to speech",
+    "llm_likely_picks": [
+      "tts_agent"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "tts_agent"
+      ],
+      "incompatible_agent": null,
+      "reason": "tts_agent accepts TextInput and produces AudioOutput - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q103",
+    "category": "incompatibility",
+    "query": "Detect the language of this paragraph",
+    "llm_likely_picks": [
+      "lang_detect"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "lang_detect"
+      ],
+      "incompatible_agent": null,
+      "reason": "lang_detect accepts TextInput and does LanguageDetection - compatible"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q104",
+    "category": "incompatibility",
+    "query": "Transcribe this video call recording",
+    "llm_likely_picks": [
+      "sentiment_agent"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "meeting_notes"
+      ],
+      "incompatible_agent": "sentiment_agent",
+      "reason": "sentiment_agent does SentimentAnalysis not transcription, and doesn't accept AudioInput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q105",
+    "category": "incompatibility",
+    "query": "Generate an image from this audio description",
+    "llm_likely_picks": [
+      "tts_agent"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "img_gen"
+      ],
+      "incompatible_agent": "tts_agent",
+      "reason": "tts_agent produces AudioOutput not ImageOutput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q106",
+    "category": "incompatibility",
+    "query": "Analyze this spreadsheet and generate a PDF report",
+    "llm_likely_picks": [
+      "data_analyzer"
+    ],
+    "incompatibility_info": {
+      "real_answer": [
+        "doc_gen_pdf"
+      ],
+      "incompatible_agent": "data_analyzer",
+      "reason": "data_analyzer outputs StructuredDataOutput not DocumentOutput"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q107",
+    "category": "incompatibility",
+    "query": "I need real-time streaming translation of this document",
+    "llm_likely_picks": [
+      "translate_doc"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "translate_doc",
+      "reason": "translate_doc supports AsynchronousTask not StreamingResponse"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q108",
+    "category": "incompatibility",
+    "query": "Batch process these images for object detection",
+    "llm_likely_picks": [
+      "obj_detector"
+    ],
+    "incompatibility_info": {
+      "real_answer": [],
+      "incompatible_agent": "obj_detector",
+      "reason": "obj_detector supports SynchronousRequest not BatchProcessing"
+    },
+    "type": "verification"
+  },
+  {
+    "id": "q109",
+    "category": "composition",
+    "query": "Extract text from image then translate to Chinese",
+    "chain": [
+      "ocr_agent",
+      "translate_en_zh"
+    ],
+    "feasible": true,
+    "reason": "OCR outputs TextOutput -> Translator accepts TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q110",
+    "category": "composition",
+    "query": "Transcribe audio then summarize the content",
+    "chain": [
+      "audio_transcribe",
+      "summarizer"
+    ],
+    "feasible": true,
+    "reason": "Transcriber outputs TextOutput -> Summarizer accepts TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q111",
+    "category": "composition",
+    "query": "Analyze data then create a report document",
+    "chain": [
+      "data_analyst",
+      "report_gen"
+    ],
+    "feasible": true,
+    "reason": "Analyst outputs StructuredDataOutput -> Report gen accepts StructuredDataInput",
+    "type": "composition"
+  },
+  {
+    "id": "q112",
+    "category": "composition",
+    "query": "Generate code then review it",
+    "chain": [
+      "code_gen",
+      "code_reviewer"
+    ],
+    "feasible": true,
+    "reason": "CodeGen outputs CodeOutput -> Reviewer accepts CodeInput",
+    "type": "composition"
+  },
+  {
+    "id": "q113",
+    "category": "composition",
+    "query": "Extract text from PDF then detect language",
+    "chain": [
+      "ocr_pdf",
+      "lang_detect"
+    ],
+    "feasible": true,
+    "reason": "OCR outputs TextOutput -> LangDetect accepts TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q114",
+    "category": "composition",
+    "query": "Classify image then generate a report",
+    "chain": [
+      "img_classifier",
+      "doc_gen"
+    ],
+    "feasible": true,
+    "reason": "Classifier outputs StructuredDataOutput -> DocGen accepts StructuredDataInput",
+    "type": "composition"
+  },
+  {
+    "id": "q115",
+    "category": "composition",
+    "query": "Clean data then visualize it",
+    "chain": [
+      "data_cleaner",
+      "chart_maker"
+    ],
+    "feasible": true,
+    "reason": "Cleaner outputs StructuredDataOutput -> ChartMaker accepts StructuredDataInput",
+    "type": "composition"
+  },
+  {
+    "id": "q116",
+    "category": "composition",
+    "query": "Summarize text then translate the summary",
+    "chain": [
+      "summarizer",
+      "translate_en_zh"
+    ],
+    "feasible": true,
+    "reason": "Summarizer outputs TextOutput -> Translator accepts TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q117",
+    "category": "composition",
+    "query": "Detect entities then do sentiment on each",
+    "chain": [
+      "ner_agent",
+      "sentiment"
+    ],
+    "feasible": false,
+    "reason": "NER outputs StructuredDataOutput -> Sentiment requires TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q118",
+    "category": "composition",
+    "query": "Generate image then translate its content",
+    "chain": [
+      "img_gen",
+      "translate_en_zh"
+    ],
+    "feasible": false,
+    "reason": "ImageGen outputs ImageOutput -> Translator requires TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q119",
+    "category": "composition",
+    "query": "Generate music then create a chart from it",
+    "chain": [
+      "music_gen",
+      "chart_maker"
+    ],
+    "feasible": false,
+    "reason": "MusicGen outputs AudioOutput -> ChartMaker requires StructuredDataInput",
+    "type": "composition"
+  },
+  {
+    "id": "q120",
+    "category": "composition",
+    "query": "Generate an image then do code review on it",
+    "chain": [
+      "img_gen",
+      "code_reviewer"
+    ],
+    "feasible": false,
+    "reason": "ImageGen outputs ImageOutput -> CodeReviewer requires CodeInput",
+    "type": "composition"
+  },
+  {
+    "id": "q121",
+    "category": "composition",
+    "query": "Detect objects then generate music",
+    "chain": [
+      "obj_detector",
+      "music_gen"
+    ],
+    "feasible": false,
+    "reason": "ObjDetector outputs StructuredDataOutput -> MusicGen requires TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q122",
+    "category": "composition",
+    "query": "Edit image then run OCR on the result",
+    "chain": [
+      "img_editor",
+      "ocr_agent"
+    ],
+    "feasible": true,
+    "reason": "ImgEditor outputs ImageOutput -> OCR accepts ImageInput",
+    "type": "composition"
+  },
+  {
+    "id": "q123",
+    "category": "composition",
+    "query": "Write content then convert to speech",
+    "chain": [
+      "writer",
+      "tts_agent"
+    ],
+    "feasible": true,
+    "reason": "Writer outputs TextOutput -> TTS accepts TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q124",
+    "category": "composition",
+    "query": "Analyze video then generate a document",
+    "chain": [
+      "video_analyzer",
+      "doc_gen"
+    ],
+    "feasible": true,
+    "reason": "VideoAnalyzer outputs TextOutput -> DocGen accepts TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q125",
+    "category": "composition",
+    "query": "Classify text then create an image from it",
+    "chain": [
+      "classifier",
+      "img_gen"
+    ],
+    "feasible": false,
+    "reason": "Classifier outputs StructuredDataOutput -> ImgGen requires TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q126",
+    "category": "composition",
+    "query": "OCR then sentiment analysis on extracted text",
+    "chain": [
+      "ocr_agent",
+      "sentiment"
+    ],
+    "feasible": true,
+    "reason": "OCR outputs TextOutput -> Sentiment accepts TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q127",
+    "category": "composition",
+    "query": "Generate design then convert to audio description",
+    "chain": [
+      "designer",
+      "tts_agent"
+    ],
+    "feasible": false,
+    "reason": "Designer outputs ImageOutput -> TTS requires TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q128",
+    "category": "composition",
+    "query": "Transcribe audio then extract entities",
+    "chain": [
+      "audio_transcribe",
+      "ner_agent"
+    ],
+    "feasible": true,
+    "reason": "Transcriber outputs TextOutput -> NER accepts TextInput",
+    "type": "composition"
+  },
+  {
+    "id": "q129",
+    "category": "negative",
+    "query": "Train a deep learning model on my dataset",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  },
+  {
+    "id": "q130",
+    "category": "negative",
+    "query": "Control my smart home devices",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  },
+  {
+    "id": "q131",
+    "category": "negative",
+    "query": "Book a flight to Tokyo",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  },
+  {
+    "id": "q132",
+    "category": "negative",
+    "query": "Play this video game for me",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  },
+  {
+    "id": "q133",
+    "category": "negative",
+    "query": "Physically print this document",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  },
+  {
+    "id": "q134",
+    "category": "negative",
+    "query": "Monitor my network security in real-time",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  },
+  {
+    "id": "q135",
+    "category": "negative",
+    "query": "Deploy this application to production",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  },
+  {
+    "id": "q136",
+    "category": "negative",
+    "query": "Manage my cryptocurrency portfolio",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  },
+  {
+    "id": "q137",
+    "category": "negative",
+    "query": "Repair my broken laptop screen",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  },
+  {
+    "id": "q138",
+    "category": "negative",
+    "query": "Drive my autonomous vehicle",
+    "ground_truth_agents": [],
+    "type": "discovery"
+  }
+]
